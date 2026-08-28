@@ -1,3 +1,9 @@
+> **Course**: CS 330: Computational Graphics and Visualization  
+> **Description**: Computational Graphics & Visualization (OpenGL / 3D) Portfolio  
+> **Part of**: [CS SWE Degree Path](https://github.com/Azteriisk/CS-SWE-Degree-Path)
+
+---
+
 # SNHU CS-330: Computational Graphics and Visualization Portfolio
 
 This is my academic portfolio for **CS-330: Computational Graphics and Visualization** at Southern New Hampshire University. The main skills this repo showcases are my work in computer graphics, spanning modern real-time 3D rendering (using modern OpenGL, C++, and custom GLSL shaders) and interactive 2D physics simulations (using legacy OpenGL).
